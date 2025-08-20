@@ -11,11 +11,6 @@ This project is an image classification solution for the Dicoding Machine Learni
 
 ## File Structure
 - `animal-classification.ipynb`: Main notebook containing all code and explanations.
-- `split_dataset/`: Cleaned and split dataset (train/val/test).
-- `best_model.keras`: Saved best model in Keras format.
-- `tfjs_model/`, `tflite/`, `saved_model/`: Exported models for deployment.
-- `subplot_figure.png`: Training/validation loss and accuracy plot.
-- `history/`: Training history in JSON format.
 - `translate.py`: Translation dictionary for class names.
 
 ## How to Run
